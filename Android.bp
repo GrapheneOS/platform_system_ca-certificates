@@ -34,3 +34,10 @@ prebuilt_etc {
     srcs: ["files/*"],
     sub_dir: "security/cacerts",
 }
+
+prebuilt_etc {
+    name: "cacerts.ota_recovery",
+    srcs: ["files/*"],
+    sub_dir: "security/cacerts",
+    ota_recovery_ramdisk: true,
+}
